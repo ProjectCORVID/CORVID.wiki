@@ -1,0 +1,35 @@
+---
+meta:
+  name: myCoreUtils
+  description: Add a programmatic way to inspect/observe a running core
+  version: 0.0.1
+  defaultCompiler: coffee-script
+  uri: file:myCore/utils.yaml
+packageCommands:
+  install:
+    require:
+      engine:
+        corvid: ^0.0.1
+      core:
+        finch: ^0.0.1
+    code: |
+      (newPackage, {engine, core}) ->
+        inspect = engine.behavior.create
+          name: 'inspect'
+          uri: newPackage.meta.uri
+          package: newPackage
+        root = core.euclidic
+        root.addBehavior
+          dimension: 'core'
+          name: 'inspectorFactory'
+          method: newPackage.methods.inspectorFactory
+  upgrade: |
+      # Nothing complicated to do in this case, but were there a schema change
+      # or something, this is where it would be made.
+      (newPackage, oldPackage) -> oldPackage.simpleReplace newPackage
+  uninstall:
+package:
+  methods:
+    inspectorFactory:
+      code: |
+        () ->

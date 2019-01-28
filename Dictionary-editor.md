@@ -1,0 +1,1 @@
+The dictionary editor is (or will be) a tool for manipulating object definitions without interacting with a live server.

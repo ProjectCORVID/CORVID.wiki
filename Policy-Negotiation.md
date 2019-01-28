@@ -1,0 +1,1 @@
+To be filled in: describe user arriving at dock, going to inn, then going to manor and what it means behind the scenes.

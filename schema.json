@@ -1,0 +1,59 @@
+{
+  "title": "Euclidic",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name for developers",
+      "minLength": 4,
+      "default": "Euclidic"
+    },
+    "behavior": {
+      "type": "object",
+      "title": "Behavior",
+      "properties": {
+        "meta": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "description": { "type": "string" },
+            "version": { "type": "string" },
+            "defaultCompiler": { "type": "string" },
+            "uri": { "type": "string" }
+          }
+        },
+        "packageCommands": {
+          "type": "object",
+          "properties": {
+          }
+        },
+        "package": {
+          "type": "object",
+          "properties": {
+          }
+        }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "format": "table",
+      "title": "Relations",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "title": "Relation",
+        "properties": {
+          "subject": {
+            "type": "string"
+          },
+          "relationship": {
+            "type": "string"
+          },
+          "object": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Entity is the fundamental unit of "existence" in the core. Entities are members of Groups, sources of and listeners for Events. Entities may be relatively abstract, such as a social group or a geographic location.
