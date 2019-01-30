@@ -51,10 +51,3 @@
     | |Persistence    |  |
     | +---------------+  |
     +--------------------+
-
-# Incomplete swim lane diagram
-
-    Human Server Session Socket Parser OuputFilter User
-      |
-      |---->
-
