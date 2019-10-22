@@ -88,8 +88,8 @@ Once a dimension is loaded it also becomes a property of the injector which was 
 ```CoffeeScript
 
   @program myModule, '_init', (dim, args...) ->
-    @engine = dim("engine", "0.0.1")
-    @core = dim("core/finch", "0.0.1")
+    @engine = dim "engine"    , "0.0.1"
+    @core   = dim "core/finch", "0.0.1"
 
     # more init...
 
