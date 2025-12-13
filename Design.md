@@ -72,7 +72,7 @@ An instance of a System (or Settings).
 
 ## [[Client]]
 
-Connects a user to some domains. MVP will have two: JavaScript in a browser and a classic telnet interface using https://github.com/TooTallNate/node-telnet.
+Connects a user to some domains. MVP will have two: JavaScript in a browser and a classic telnet interface.
 
 # Sub-projects
 
